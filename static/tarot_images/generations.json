@@ -1,0 +1,1219 @@
+{
+  "runs": [
+    {
+      "image_id": 1,
+      "file": "tarot_img_00001.png",
+      "timestamp": "2026-07-29T19:59:25.494808",
+      "style": "Gothic",
+      "card": "The Fool",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring The Fool, in Gothic style, Intricate, flowing lines, pastel colors, and elegant, decorative elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12345
+    },
+    {
+      "image_id": 2,
+      "file": "tarot_img_00002.png",
+      "timestamp": "2026-07-29T20:00:35.431830",
+      "style": "Gothic",
+      "card": "The Magician",
+      "prompt": "Masterpiece, Create a Tarot  depicting The Magician, card in Gothic style, Dark, mysterious, with ornate, medieval-inspired details., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12346
+    },
+    {
+      "image_id": 3,
+      "file": "tarot_img_00003.png",
+      "timestamp": "2026-07-29T20:01:46.528256",
+      "style": "Gothic",
+      "card": "The High Priestess",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The High Priestess, in Gothic style, Soft, ethereal, with delicate, flowing colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12347
+    },
+    {
+      "image_id": 4,
+      "file": "tarot_img_00004.png",
+      "timestamp": "2026-07-29T20:02:57.456442",
+      "style": "Gothic",
+      "card": "The Empress",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  illustrating The Empress, in Gothic style, Mechanical, Victorian, with gears, cogs, and brass elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12348
+    },
+    {
+      "image_id": 5,
+      "file": "tarot_img_00005.png",
+      "timestamp": "2026-07-29T20:04:08.536702",
+      "style": "Gothic",
+      "card": "The Emperor",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying The Emperor in Gothic style,, Futuristic, neon lights, with a gritty, urban atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12349
+    },
+    {
+      "image_id": 6,
+      "file": "tarot_img_00006.png",
+      "timestamp": "2026-07-29T20:05:18.621695",
+      "style": "Gothic",
+      "card": "The Hierophant",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  featuring The Hierophant, in Gothic style, Aged, sepia tones, with classic, old-world charm., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12350
+    },
+    {
+      "image_id": 7,
+      "file": "tarot_img_00007.png",
+      "timestamp": "2026-07-29T20:06:29.996760",
+      "style": "Gothic",
+      "card": "The Lovers",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting The Lovers, in Gothic style, Magical, otherworldly, with vibrant, enchanting colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12351
+    },
+    {
+      "image_id": 8,
+      "file": "tarot_img_00008.png",
+      "timestamp": "2026-07-29T20:07:41.645922",
+      "style": "Gothic",
+      "card": "The Chariot",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The Chariot, in Gothic style, Clean, simple lines, with a modern, uncluttered look., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12352
+    },
+    {
+      "image_id": 9,
+      "file": "tarot_img_00009.png",
+      "timestamp": "2026-07-29T20:08:52.980760",
+      "style": "Gothic",
+      "card": "Strength",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating Strength, in Gothic style, Dreamlike, bizarre, with unexpected, imaginative elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12353
+    },
+    {
+      "image_id": 10,
+      "file": "tarot_img_00010.png",
+      "timestamp": "2026-07-29T20:10:03.384775",
+      "style": "Gothic",
+      "card": "The Hermit",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying The Hermit, in Gothic style, Bold, geometric shapes, with a focus on color and form., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12354
+    },
+    {
+      "image_id": 11,
+      "file": "tarot_img_00011.png",
+      "timestamp": "2026-07-29T20:11:14.975809",
+      "style": "Gothic",
+      "card": "The Wheel of Fortune",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  featuring The Wheel of Fortune, in Gothic style, Bright, bold colors, with a playful, comic book feel., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12355
+    },
+    {
+      "image_id": 12,
+      "file": "tarot_img_00012.png",
+      "timestamp": "2026-07-29T20:12:26.067917",
+      "style": "Gothic",
+      "card": "Justice",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting Justice, in Gothic style, Classical, detailed, with rich, historical elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12356
+    },
+    {
+      "image_id": 13,
+      "file": "tarot_img_00013.png",
+      "timestamp": "2026-07-29T20:13:39.061777",
+      "style": "Gothic",
+      "card": "The Hanged Man",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The Hanged Man, in Gothic style, Vibrant, expressive, with dynamic, exaggerated features., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12357
+    },
+    {
+      "image_id": 14,
+      "file": "tarot_img_00014.png",
+      "timestamp": "2026-07-29T20:14:50.833046",
+      "style": "Gothic",
+      "card": "Death",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  illustrating Death, in Gothic style, Soft, blurred edges, with a focus on light and color., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12358
+    },
+    {
+      "image_id": 15,
+      "file": "tarot_img_00015.png",
+      "timestamp": "2026-07-29T20:16:02.419622",
+      "style": "Gothic",
+      "card": "Temperance",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying Temperance, in Gothic style, Nostalgic, with bold, vintage colors and patterns., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12359
+    },
+    {
+      "image_id": 16,
+      "file": "tarot_img_00016.png",
+      "timestamp": "2026-07-29T20:17:13.674719",
+      "style": "Gothic",
+      "card": "The Devil",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring The Devil, in Gothic style, Ornate, detailed, with a dark, elegant atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12360
+    },
+    {
+      "image_id": 17,
+      "file": "tarot_img_00017.png",
+      "timestamp": "2026-07-29T20:18:23.963252",
+      "style": "Gothic",
+      "card": "The Tower",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting The Tower, in Gothic style, Sleek, modern, with advanced, high-tech elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12361
+    },
+    {
+      "image_id": 18,
+      "file": "tarot_img_00018.png",
+      "timestamp": "2026-07-29T20:19:35.631659",
+      "style": "Gothic",
+      "card": "The Star",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card showing The Star, in Gothic style, Intricate, knotwork designs, with earthy, natural colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12362
+    },
+    {
+      "image_id": 19,
+      "file": "tarot_img_00019.png",
+      "timestamp": "2026-07-29T20:20:47.081938",
+      "style": "Gothic",
+      "card": "The Moon",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating The Moon, in Gothic style, Bold, dynamic lines, with vibrant, action-packed scenes., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12363
+    },
+    {
+      "image_id": 20,
+      "file": "tarot_img_00020.png",
+      "timestamp": "2026-07-29T20:21:58.564272",
+      "style": "Gothic",
+      "card": "The Sun",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card portraying The Sun, in Gothic style, Free-spirited, colorful, with eclectic, artistic elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12364
+    },
+    {
+      "image_id": 21,
+      "file": "tarot_img_00021.png",
+      "timestamp": "2026-07-29T20:23:10.810434",
+      "style": "Gothic",
+      "card": "Judgment",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring Judgment, in Gothic style, Historical, detailed, with rich, period-specific elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12365
+    },
+    {
+      "image_id": 22,
+      "file": "tarot_img_00022.png",
+      "timestamp": "2026-07-29T20:24:22.674927",
+      "style": "Gothic",
+      "card": "The World",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The World, in Gothic style, Bright, swirling colors, with a trippy, mind-bending feel., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12366
+    },
+    {
+      "image_id": 23,
+      "file": "tarot_img_00023.png",
+      "timestamp": "2026-07-29T20:25:34.935190",
+      "style": "Gothic",
+      "card": "The Ace of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card showing The Ace of Cups, in Gothic style, Bold, geometric patterns, with earthy, natural tones., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12367
+    },
+    {
+      "image_id": 24,
+      "file": "tarot_img_00024.png",
+      "timestamp": "2026-07-29T20:26:46.505021",
+      "style": "Gothic",
+      "card": "The King of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating The King of Swords, in Gothic style, Ornate, luxurious, with rich, detailed elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12368
+    },
+    {
+      "image_id": 25,
+      "file": "tarot_img_00025.png",
+      "timestamp": "2026-07-29T20:27:58.314264",
+      "style": "Gothic",
+      "card": "The Queen of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card portraying The Queen of Pentacles, in Gothic style, Modern, sleek, with a focus on simplicity and elegance., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12369
+    },
+    {
+      "image_id": 26,
+      "file": "tarot_img_00026.png",
+      "timestamp": "2026-07-29T20:29:10.505063",
+      "style": "Gothic",
+      "card": "The Ace of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ace of Wands, in Gothic style, A radiant wooden wand bursting with new life and energy, ornate border, mystical atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12370
+    },
+    {
+      "image_id": 27,
+      "file": "tarot_img_00027.png",
+      "timestamp": "2026-07-29T20:30:24.960002",
+      "style": "Gothic",
+      "card": "The Two of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Wands, in Gothic style, A figure surveying distant lands while holding two wands, rich symbolism, decorative frame., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12371
+    },
+    {
+      "image_id": 28,
+      "file": "tarot_img_00028.png",
+      "timestamp": "2026-07-29T20:31:37.974505",
+      "style": "Gothic",
+      "card": "The Three of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Wands, in Gothic style, A traveler overlooking the sea and distant horizons, ornate details, mystical setting., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12372
+    },
+    {
+      "image_id": 29,
+      "file": "tarot_img_00029.png",
+      "timestamp": "2026-07-29T20:32:50.442887",
+      "style": "Gothic",
+      "card": "The Four of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Wands, in Gothic style, Four flowering wands forming a ceremonial archway, joyful celebration, elegant border., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12373
+    },
+    {
+      "image_id": 30,
+      "file": "tarot_img_00030.png",
+      "timestamp": "2026-07-29T20:34:02.481287",
+      "style": "Gothic",
+      "card": "The Five of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Wands, in Gothic style, Five figures engaged in symbolic competition with wands, dynamic composition., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12374
+    },
+    {
+      "image_id": 31,
+      "file": "tarot_img_00031.png",
+      "timestamp": "2026-07-29T20:35:12.724731",
+      "style": "Gothic",
+      "card": "The Six of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Wands, in Gothic style, A triumphant rider carrying a victory wreath atop a wand, regal and ornate., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12375
+    },
+    {
+      "image_id": 32,
+      "file": "tarot_img_00032.png",
+      "timestamp": "2026-07-29T20:36:24.738916",
+      "style": "Gothic",
+      "card": "The Seven of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Wands, in Gothic style, A lone defender standing firm against adversity, dramatic perspective., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12376
+    },
+    {
+      "image_id": 33,
+      "file": "tarot_img_00033.png",
+      "timestamp": "2026-07-29T20:37:36.539602",
+      "style": "Gothic",
+      "card": "The Eight of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Wands, in Gothic style, Eight flying wands racing through the sky, swift movement, magical energy., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12377
+    },
+    {
+      "image_id": 34,
+      "file": "tarot_img_00034.png",
+      "timestamp": "2026-07-29T20:38:47.590667",
+      "style": "Gothic",
+      "card": "The Nine of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Wands, in Gothic style, A weary guardian standing watch with nine wands, determined expression., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12378
+    },
+    {
+      "image_id": 35,
+      "file": "tarot_img_00035.png",
+      "timestamp": "2026-07-29T20:39:58.125615",
+      "style": "Gothic",
+      "card": "The Ten of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Wands, in Gothic style, A burdened traveler carrying ten heavy wands, richly symbolic artwork., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12379
+    },
+    {
+      "image_id": 36,
+      "file": "tarot_img_00036.png",
+      "timestamp": "2026-07-29T20:41:09.666524",
+      "style": "Gothic",
+      "card": "The Page of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Wands, in Gothic style, A youthful messenger holding a flowering wand, adventurous spirit., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12380
+    },
+    {
+      "image_id": 37,
+      "file": "tarot_img_00037.png",
+      "timestamp": "2026-07-29T20:42:19.704912",
+      "style": "Gothic",
+      "card": "The Knight of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Wands, in Gothic style, A fearless knight charging forward on horseback with a blazing wand., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12381
+    },
+    {
+      "image_id": 38,
+      "file": "tarot_img_00038.png",
+      "timestamp": "2026-07-29T20:43:24.737467",
+      "style": "Gothic",
+      "card": "The Queen of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Wands, in Gothic style, A confident queen seated with a flowering wand and sunflower, elegant composition., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12382
+    },
+    {
+      "image_id": 39,
+      "file": "tarot_img_00039.png",
+      "timestamp": "2026-07-29T20:44:30.503422",
+      "style": "Gothic",
+      "card": "The King of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Wands, in Gothic style, A powerful king seated upon a carved throne holding a flaming wand., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12383
+    },
+    {
+      "image_id": 40,
+      "file": "tarot_img_00040.png",
+      "timestamp": "2026-07-29T20:45:36.878822",
+      "style": "Gothic",
+      "card": "The Two of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Cups, in Gothic style, Two figures exchanging golden cups beneath a mystical caduceus, harmonious design., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12384
+    },
+    {
+      "image_id": 41,
+      "file": "tarot_img_00041.png",
+      "timestamp": "2026-07-29T20:46:41.032918",
+      "style": "Gothic",
+      "card": "The Three of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Cups, in Gothic style, Three joyful companions raising cups in celebration, vibrant decorative border., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12385
+    },
+    {
+      "image_id": 42,
+      "file": "tarot_img_00042.png",
+      "timestamp": "2026-07-29T20:47:45.753807",
+      "style": "Gothic",
+      "card": "The Four of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Cups, in Gothic style, A contemplative figure ignoring a mystical cup offered from the clouds., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12386
+    },
+    {
+      "image_id": 43,
+      "file": "tarot_img_00043.png",
+      "timestamp": "2026-07-29T20:48:50.694611",
+      "style": "Gothic",
+      "card": "The Five of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Cups, in Gothic style, A sorrowful figure mourning spilled cups while hope remains behind., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12387
+    },
+    {
+      "image_id": 44,
+      "file": "tarot_img_00044.png",
+      "timestamp": "2026-07-29T20:49:54.173511",
+      "style": "Gothic",
+      "card": "The Six of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Cups, in Gothic style, Two children exchanging flower-filled cups, nostalgic and peaceful., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12388
+    },
+    {
+      "image_id": 45,
+      "file": "tarot_img_00045.png",
+      "timestamp": "2026-07-29T20:50:59.076272",
+      "style": "Gothic",
+      "card": "The Seven of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Cups, in Gothic style, Seven floating cups filled with magical visions and mysterious treasures., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12389
+    },
+    {
+      "image_id": 46,
+      "file": "tarot_img_00046.png",
+      "timestamp": "2026-07-29T20:52:03.051873",
+      "style": "Gothic",
+      "card": "The Eight of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Cups, in Gothic style, A solitary traveler leaving eight cups beneath a moonlit sky., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12390
+    },
+    {
+      "image_id": 47,
+      "file": "tarot_img_00047.png",
+      "timestamp": "2026-07-29T20:53:07.994950",
+      "style": "Gothic",
+      "card": "The Nine of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Cups, in Gothic style, A contented figure seated proudly before nine golden cups, luxurious atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12391
+    },
+    {
+      "image_id": 48,
+      "file": "tarot_img_00048.png",
+      "timestamp": "2026-07-29T20:54:17.492819",
+      "style": "Gothic",
+      "card": "The Ten of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Cups, in Gothic style, A joyful family beneath a rainbow of ten shining cups, idyllic scenery., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12392
+    },
+    {
+      "image_id": 49,
+      "file": "tarot_img_00049.png",
+      "timestamp": "2026-07-29T20:55:22.154130",
+      "style": "Gothic",
+      "card": "The Page of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Cups, in Gothic style, A youthful dreamer holding a cup with a mystical fish emerging., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12393
+    },
+    {
+      "image_id": 50,
+      "file": "tarot_img_00050.png",
+      "timestamp": "2026-07-29T20:56:28.290275",
+      "style": "Gothic",
+      "card": "The Knight of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Cups, in Gothic style, A graceful knight riding calmly while carrying an ornate cup., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12394
+    },
+    {
+      "image_id": 51,
+      "file": "tarot_img_00051.png",
+      "timestamp": "2026-07-29T20:57:33.524192",
+      "style": "Gothic",
+      "card": "The Queen of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Cups, in Gothic style, A serene queen holding an elaborately carved chalice beside tranquil waters., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12395
+    },
+    {
+      "image_id": 52,
+      "file": "tarot_img_00052.png",
+      "timestamp": "2026-07-29T20:58:38.581685",
+      "style": "Gothic",
+      "card": "The King of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Cups, in Gothic style, A wise king seated upon a throne floating above the sea with a sacred cup., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12396
+    },
+    {
+      "image_id": 53,
+      "file": "tarot_img_00053.png",
+      "timestamp": "2026-07-29T20:59:45.253380",
+      "style": "Gothic",
+      "card": "The Ace of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ace of Swords, in Gothic style, A divine sword crowned with light emerging from the clouds., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12397
+    },
+    {
+      "image_id": 54,
+      "file": "tarot_img_00054.png",
+      "timestamp": "2026-07-29T21:00:53.879980",
+      "style": "Gothic",
+      "card": "The Two of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Swords, in Gothic style, A blindfolded figure crossing two swords beneath the moon., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12398
+    },
+    {
+      "image_id": 55,
+      "file": "tarot_img_00055.png",
+      "timestamp": "2026-07-29T21:01:58.871619",
+      "style": "Gothic",
+      "card": "The Three of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Swords, in Gothic style, A heart pierced by three swords beneath storm clouds, emotionally powerful., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12399
+    },
+    {
+      "image_id": 56,
+      "file": "tarot_img_00056.png",
+      "timestamp": "2026-07-29T21:03:08.675364",
+      "style": "Gothic",
+      "card": "The Four of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Swords, in Gothic style, A peaceful knight resting within an ancient sanctuary., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12400
+    },
+    {
+      "image_id": 57,
+      "file": "tarot_img_00057.png",
+      "timestamp": "2026-07-29T21:04:17.000593",
+      "style": "Gothic",
+      "card": "The Five of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Swords, in Gothic style, A victorious figure gathering abandoned swords after conflict., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12401
+    },
+    {
+      "image_id": 58,
+      "file": "tarot_img_00058.png",
+      "timestamp": "2026-07-29T21:05:23.438652",
+      "style": "Gothic",
+      "card": "The Six of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Swords, in Gothic style, A quiet boat journey carrying six swords across calm waters., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12402
+    },
+    {
+      "image_id": 59,
+      "file": "tarot_img_00059.png",
+      "timestamp": "2026-07-29T21:06:29.415198",
+      "style": "Gothic",
+      "card": "The Seven of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Swords, in Gothic style, A clever figure quietly carrying away five swords under cover of darkness., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12403
+    },
+    {
+      "image_id": 60,
+      "file": "tarot_img_00060.png",
+      "timestamp": "2026-07-29T21:07:33.788869",
+      "style": "Gothic",
+      "card": "The Eight of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Swords, in Gothic style, A bound figure surrounded by eight swords, mysterious and symbolic., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12404
+    },
+    {
+      "image_id": 61,
+      "file": "tarot_img_00061.png",
+      "timestamp": "2026-07-29T21:08:39.637196",
+      "style": "Gothic",
+      "card": "The Nine of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Swords, in Gothic style, A distressed figure awakening from troubling dreams beneath nine swords., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12405
+    },
+    {
+      "image_id": 62,
+      "file": "tarot_img_00062.png",
+      "timestamp": "2026-07-29T21:09:44.319345",
+      "style": "Gothic",
+      "card": "The Ten of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Swords, in Gothic style, A dramatic sunrise beyond a fallen figure pierced by ten swords., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12406
+    },
+    {
+      "image_id": 63,
+      "file": "tarot_img_00063.png",
+      "timestamp": "2026-07-29T21:10:49.254721",
+      "style": "Gothic",
+      "card": "The Page of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Swords, in Gothic style, A vigilant youth holding a raised sword against the wind., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12407
+    },
+    {
+      "image_id": 64,
+      "file": "tarot_img_00064.png",
+      "timestamp": "2026-07-29T21:11:54.691387",
+      "style": "Gothic",
+      "card": "The Knight of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Swords, in Gothic style, A fearless knight charging into battle beneath stormy skies., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12408
+    },
+    {
+      "image_id": 65,
+      "file": "tarot_img_00065.png",
+      "timestamp": "2026-07-29T21:13:00.313332",
+      "style": "Gothic",
+      "card": "The Queen of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Swords, in Gothic style, A wise queen seated upon a throne holding an upright sword., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12409
+    },
+    {
+      "image_id": 66,
+      "file": "tarot_img_00066.png",
+      "timestamp": "2026-07-29T21:14:05.990960",
+      "style": "Gothic",
+      "card": "The King of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Swords, in Gothic style, A noble king seated confidently with an ornate sword and regal authority., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12410
+    },
+    {
+      "image_id": 67,
+      "file": "tarot_img_00067.png",
+      "timestamp": "2026-07-29T21:15:11.083164",
+      "style": "Gothic",
+      "card": "The Ace of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ace of Pentacles, in Gothic style, A glowing golden pentacle emerging from the clouds above a flourishing garden., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12411
+    },
+    {
+      "image_id": 68,
+      "file": "tarot_img_00068.png",
+      "timestamp": "2026-07-29T21:16:15.973919",
+      "style": "Gothic",
+      "card": "The Two of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Pentacles, in Gothic style, A figure skillfully balancing two pentacles joined by an infinity ribbon., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12412
+    },
+    {
+      "image_id": 69,
+      "file": "tarot_img_00069.png",
+      "timestamp": "2026-07-29T21:17:21.010268",
+      "style": "Gothic",
+      "card": "The Three of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Pentacles, in Gothic style, Skilled artisans collaborating within a magnificent cathedral., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12413
+    },
+    {
+      "image_id": 70,
+      "file": "tarot_img_00070.png",
+      "timestamp": "2026-07-29T21:18:27.069712",
+      "style": "Gothic",
+      "card": "The Four of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Pentacles, in Gothic style, A guarded figure securely holding four golden pentacles., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12414
+    },
+    {
+      "image_id": 71,
+      "file": "tarot_img_00071.png",
+      "timestamp": "2026-07-29T21:19:33.481740",
+      "style": "Gothic",
+      "card": "The Five of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Pentacles, in Gothic style, Two travelers passing a glowing cathedral window during winter., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12415
+    },
+    {
+      "image_id": 72,
+      "file": "tarot_img_00072.png",
+      "timestamp": "2026-07-29T21:20:41.376952",
+      "style": "Gothic",
+      "card": "The Six of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Pentacles, in Gothic style, A generous benefactor distributing golden pentacles with balanced scales., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12416
+    },
+    {
+      "image_id": 73,
+      "file": "tarot_img_00073.png",
+      "timestamp": "2026-07-29T21:21:48.012643",
+      "style": "Gothic",
+      "card": "The Seven of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Pentacles, in Gothic style, A gardener patiently examining a flourishing pentacle tree., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12417
+    },
+    {
+      "image_id": 74,
+      "file": "tarot_img_00074.png",
+      "timestamp": "2026-07-29T21:22:54.033891",
+      "style": "Gothic",
+      "card": "The Eight of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Pentacles, in Gothic style, A master craftsman carefully engraving golden pentacles., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12418
+    },
+    {
+      "image_id": 75,
+      "file": "tarot_img_00075.png",
+      "timestamp": "2026-07-29T21:23:59.816663",
+      "style": "Gothic",
+      "card": "The Nine of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Pentacles, in Gothic style, An elegant noblewoman standing within a lush vineyard accompanied by a falcon., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12419
+    },
+    {
+      "image_id": 76,
+      "file": "tarot_img_00076.png",
+      "timestamp": "2026-07-29T21:25:06.347270",
+      "style": "Gothic",
+      "card": "The Ten of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Pentacles, in Gothic style, A prosperous family surrounded by ten golden pentacles within an ancient estate., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12420
+    },
+    {
+      "image_id": 77,
+      "file": "tarot_img_00077.png",
+      "timestamp": "2026-07-29T21:26:10.684793",
+      "style": "Gothic",
+      "card": "The Page of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Pentacles, in Gothic style, A thoughtful youth admiring a glowing golden pentacle., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12421
+    },
+    {
+      "image_id": 78,
+      "file": "tarot_img_00078.png",
+      "timestamp": "2026-07-29T21:27:15.438588",
+      "style": "Gothic",
+      "card": "The Knight of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Pentacles, in Gothic style, A steadfast knight holding a golden pentacle atop a powerful horse., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12422
+    },
+    {
+      "image_id": 79,
+      "file": "tarot_img_00079.png",
+      "timestamp": "2026-07-29T21:28:20.031924",
+      "style": "Gothic",
+      "card": "The Queen of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Pentacles, in Gothic style, A graceful queen seated upon a throne holding a richly decorated pentacle., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12423
+    },
+    {
+      "image_id": 80,
+      "file": "tarot_img_00080.png",
+      "timestamp": "2026-07-29T21:29:24.839812",
+      "style": "Gothic",
+      "card": "The King of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Pentacles, in Gothic style, A prosperous king seated upon an ornate throne surrounded by symbols of abundance., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12424
+    },
+    {
+      "image_id": 81,
+      "file": "tarot_img_00081.png",
+      "timestamp": "2026-07-29T21:30:28.888331",
+      "style": "Watercolor",
+      "card": "The Fool",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring The Fool, in Watercolor style, Intricate, flowing lines, pastel colors, and elegant, decorative elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12425
+    },
+    {
+      "image_id": 82,
+      "file": "tarot_img_00082.png",
+      "timestamp": "2026-07-29T21:31:36.887700",
+      "style": "Watercolor",
+      "card": "The Magician",
+      "prompt": "Masterpiece, Create a Tarot  depicting The Magician, card in Watercolor style, Dark, mysterious, with ornate, medieval-inspired details., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12426
+    },
+    {
+      "image_id": 83,
+      "file": "tarot_img_00083.png",
+      "timestamp": "2026-07-29T21:32:41.917100",
+      "style": "Watercolor",
+      "card": "The High Priestess",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The High Priestess, in Watercolor style, Soft, ethereal, with delicate, flowing colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12427
+    },
+    {
+      "image_id": 84,
+      "file": "tarot_img_00084.png",
+      "timestamp": "2026-07-29T21:33:48.022884",
+      "style": "Watercolor",
+      "card": "The Empress",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  illustrating The Empress, in Watercolor style, Mechanical, Victorian, with gears, cogs, and brass elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12428
+    },
+    {
+      "image_id": 85,
+      "file": "tarot_img_00085.png",
+      "timestamp": "2026-07-29T21:36:52.377229",
+      "style": "Watercolor",
+      "card": "The Emperor",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying The Emperor in Watercolor style,, Futuristic, neon lights, with a gritty, urban atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12429
+    },
+    {
+      "image_id": 86,
+      "file": "tarot_img_00086.png",
+      "timestamp": "2026-07-29T21:37:56.778947",
+      "style": "Watercolor",
+      "card": "The Hierophant",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  featuring The Hierophant, in Watercolor style, Aged, sepia tones, with classic, old-world charm., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12430
+    },
+    {
+      "image_id": 87,
+      "file": "tarot_img_00087.png",
+      "timestamp": "2026-07-29T21:39:00.327592",
+      "style": "Watercolor",
+      "card": "The Lovers",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting The Lovers, in Watercolor style, Magical, otherworldly, with vibrant, enchanting colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12431
+    },
+    {
+      "image_id": 88,
+      "file": "tarot_img_00088.png",
+      "timestamp": "2026-07-29T21:40:04.694293",
+      "style": "Watercolor",
+      "card": "The Chariot",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The Chariot, in Watercolor style, Clean, simple lines, with a modern, uncluttered look., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12432
+    },
+    {
+      "image_id": 89,
+      "file": "tarot_img_00089.png",
+      "timestamp": "2026-07-29T21:41:08.088383",
+      "style": "Watercolor",
+      "card": "Strength",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating Strength, in Watercolor style, Dreamlike, bizarre, with unexpected, imaginative elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12433
+    },
+    {
+      "image_id": 90,
+      "file": "tarot_img_00090.png",
+      "timestamp": "2026-07-29T21:42:12.131139",
+      "style": "Watercolor",
+      "card": "The Hermit",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying The Hermit, in Watercolor style, Bold, geometric shapes, with a focus on color and form., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12434
+    },
+    {
+      "image_id": 91,
+      "file": "tarot_img_00091.png",
+      "timestamp": "2026-07-29T21:43:18.212727",
+      "style": "Watercolor",
+      "card": "The Wheel of Fortune",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  featuring The Wheel of Fortune, in Watercolor style, Bright, bold colors, with a playful, comic book feel., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12435
+    },
+    {
+      "image_id": 92,
+      "file": "tarot_img_00092.png",
+      "timestamp": "2026-07-29T21:44:23.218813",
+      "style": "Watercolor",
+      "card": "Justice",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting Justice, in Watercolor style, Classical, detailed, with rich, historical elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12436
+    },
+    {
+      "image_id": 93,
+      "file": "tarot_img_00093.png",
+      "timestamp": "2026-07-29T21:45:28.740442",
+      "style": "Watercolor",
+      "card": "The Hanged Man",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  showing The Hanged Man, in Watercolor style, Vibrant, expressive, with dynamic, exaggerated features., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12437
+    },
+    {
+      "image_id": 94,
+      "file": "tarot_img_00094.png",
+      "timestamp": "2026-07-29T21:46:33.088375",
+      "style": "Watercolor",
+      "card": "Death",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  illustrating Death, in Watercolor style, Soft, blurred edges, with a focus on light and color., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12438
+    },
+    {
+      "image_id": 95,
+      "file": "tarot_img_00095.png",
+      "timestamp": "2026-07-29T21:47:37.165472",
+      "style": "Watercolor",
+      "card": "Temperance",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  portraying Temperance, in Watercolor style, Nostalgic, with bold, vintage colors and patterns., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12439
+    },
+    {
+      "image_id": 96,
+      "file": "tarot_img_00096.png",
+      "timestamp": "2026-07-29T21:48:41.674736",
+      "style": "Watercolor",
+      "card": "The Devil",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring The Devil, in Watercolor style, Ornate, detailed, with a dark, elegant atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12440
+    },
+    {
+      "image_id": 97,
+      "file": "tarot_img_00097.png",
+      "timestamp": "2026-07-29T21:49:46.006800",
+      "style": "Watercolor",
+      "card": "The Tower",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card  depicting The Tower, in Watercolor style, Sleek, modern, with advanced, high-tech elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12441
+    },
+    {
+      "image_id": 98,
+      "file": "tarot_img_00098.png",
+      "timestamp": "2026-07-29T21:50:51.302153",
+      "style": "Watercolor",
+      "card": "The Star",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card showing The Star, in Watercolor style, Intricate, knotwork designs, with earthy, natural colors., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12442
+    },
+    {
+      "image_id": 99,
+      "file": "tarot_img_00099.png",
+      "timestamp": "2026-07-29T21:51:55.155908",
+      "style": "Watercolor",
+      "card": "The Moon",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating The Moon, in Watercolor style, Bold, dynamic lines, with vibrant, action-packed scenes., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12443
+    },
+    {
+      "image_id": 100,
+      "file": "tarot_img_00100.png",
+      "timestamp": "2026-07-29T21:52:58.464521",
+      "style": "Watercolor",
+      "card": "The Sun",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card portraying The Sun, in Watercolor style, Free-spirited, colorful, with eclectic, artistic elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12444
+    },
+    {
+      "image_id": 101,
+      "file": "tarot_img_00101.png",
+      "timestamp": "2026-07-29T21:54:01.521280",
+      "style": "Watercolor",
+      "card": "Judgment",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card featuring Judgment, in Watercolor style, Historical, detailed, with rich, period-specific elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12445
+    },
+    {
+      "image_id": 102,
+      "file": "tarot_img_00102.png",
+      "timestamp": "2026-07-29T21:55:05.450654",
+      "style": "Watercolor",
+      "card": "The World",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The World, in Watercolor style, Bright, swirling colors, with a trippy, mind-bending feel., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12446
+    },
+    {
+      "image_id": 103,
+      "file": "tarot_img_00103.png",
+      "timestamp": "2026-07-29T21:56:15.067762",
+      "style": "Watercolor",
+      "card": "The Ace of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card showing The Ace of Cups, in Watercolor style, Bold, geometric patterns, with earthy, natural tones., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12447
+    },
+    {
+      "image_id": 104,
+      "file": "tarot_img_00104.png",
+      "timestamp": "2026-07-29T21:57:27.076470",
+      "style": "Watercolor",
+      "card": "The King of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card illustrating The King of Swords, in Watercolor style, Ornate, luxurious, with rich, detailed elements., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12448
+    },
+    {
+      "image_id": 105,
+      "file": "tarot_img_00105.png",
+      "timestamp": "2026-07-29T21:58:39.219446",
+      "style": "Watercolor",
+      "card": "The Queen of Pentacles",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card portraying The Queen of Pentacles, in Watercolor style, Modern, sleek, with a focus on simplicity and elegance., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12449
+    },
+    {
+      "image_id": 106,
+      "file": "tarot_img_00106.png",
+      "timestamp": "2026-07-29T21:59:50.443425",
+      "style": "Watercolor",
+      "card": "The Ace of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ace of Wands, in Watercolor style, A radiant wooden wand bursting with new life and energy, ornate border, mystical atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12450
+    },
+    {
+      "image_id": 107,
+      "file": "tarot_img_00107.png",
+      "timestamp": "2026-07-29T22:01:02.089709",
+      "style": "Watercolor",
+      "card": "The Two of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Wands, in Watercolor style, A figure surveying distant lands while holding two wands, rich symbolism, decorative frame., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12451
+    },
+    {
+      "image_id": 108,
+      "file": "tarot_img_00108.png",
+      "timestamp": "2026-07-29T22:02:13.487226",
+      "style": "Watercolor",
+      "card": "The Three of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Wands, in Watercolor style, A traveler overlooking the sea and distant horizons, ornate details, mystical setting., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12452
+    },
+    {
+      "image_id": 109,
+      "file": "tarot_img_00109.png",
+      "timestamp": "2026-07-29T22:03:18.851457",
+      "style": "Watercolor",
+      "card": "The Four of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Wands, in Watercolor style, Four flowering wands forming a ceremonial archway, joyful celebration, elegant border., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12453
+    },
+    {
+      "image_id": 110,
+      "file": "tarot_img_00110.png",
+      "timestamp": "2026-07-29T22:04:24.908410",
+      "style": "Watercolor",
+      "card": "The Five of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Wands, in Watercolor style, Five figures engaged in symbolic competition with wands, dynamic composition., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12454
+    },
+    {
+      "image_id": 111,
+      "file": "tarot_img_00111.png",
+      "timestamp": "2026-07-29T22:05:32.135187",
+      "style": "Watercolor",
+      "card": "The Six of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Wands, in Watercolor style, A triumphant rider carrying a victory wreath atop a wand, regal and ornate., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12455
+    },
+    {
+      "image_id": 112,
+      "file": "tarot_img_00112.png",
+      "timestamp": "2026-07-29T22:06:36.541108",
+      "style": "Watercolor",
+      "card": "The Seven of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Wands, in Watercolor style, A lone defender standing firm against adversity, dramatic perspective., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12456
+    },
+    {
+      "image_id": 113,
+      "file": "tarot_img_00113.png",
+      "timestamp": "2026-07-29T22:07:40.741836",
+      "style": "Watercolor",
+      "card": "The Eight of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Wands, in Watercolor style, Eight flying wands racing through the sky, swift movement, magical energy., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12457
+    },
+    {
+      "image_id": 114,
+      "file": "tarot_img_00114.png",
+      "timestamp": "2026-07-29T22:08:43.179981",
+      "style": "Watercolor",
+      "card": "The Nine of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Wands, in Watercolor style, A weary guardian standing watch with nine wands, determined expression., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12458
+    },
+    {
+      "image_id": 115,
+      "file": "tarot_img_00115.png",
+      "timestamp": "2026-07-29T22:09:43.385938",
+      "style": "Watercolor",
+      "card": "The Ten of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Wands, in Watercolor style, A burdened traveler carrying ten heavy wands, richly symbolic artwork., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12459
+    },
+    {
+      "image_id": 116,
+      "file": "tarot_img_00116.png",
+      "timestamp": "2026-07-29T22:10:43.743977",
+      "style": "Watercolor",
+      "card": "The Page of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Wands, in Watercolor style, A youthful messenger holding a flowering wand, adventurous spirit., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12460
+    },
+    {
+      "image_id": 117,
+      "file": "tarot_img_00117.png",
+      "timestamp": "2026-07-29T22:11:44.165738",
+      "style": "Watercolor",
+      "card": "The Knight of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Wands, in Watercolor style, A fearless knight charging forward on horseback with a blazing wand., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12461
+    },
+    {
+      "image_id": 118,
+      "file": "tarot_img_00118.png",
+      "timestamp": "2026-07-29T22:12:43.683940",
+      "style": "Watercolor",
+      "card": "The Queen of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Wands, in Watercolor style, A confident queen seated with a flowering wand and sunflower, elegant composition., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12462
+    },
+    {
+      "image_id": 119,
+      "file": "tarot_img_00119.png",
+      "timestamp": "2026-07-29T22:13:44.019739",
+      "style": "Watercolor",
+      "card": "The King of Wands",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Wands, in Watercolor style, A powerful king seated upon a carved throne holding a flaming wand., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12463
+    },
+    {
+      "image_id": 120,
+      "file": "tarot_img_00120.png",
+      "timestamp": "2026-07-29T22:14:44.283989",
+      "style": "Watercolor",
+      "card": "The Two of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Cups, in Watercolor style, Two figures exchanging golden cups beneath a mystical caduceus, harmonious design., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12464
+    },
+    {
+      "image_id": 121,
+      "file": "tarot_img_00121.png",
+      "timestamp": "2026-07-29T22:15:43.952015",
+      "style": "Watercolor",
+      "card": "The Three of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Cups, in Watercolor style, Three joyful companions raising cups in celebration, vibrant decorative border., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12465
+    },
+    {
+      "image_id": 122,
+      "file": "tarot_img_00122.png",
+      "timestamp": "2026-07-29T22:16:45.509899",
+      "style": "Watercolor",
+      "card": "The Four of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Four of Cups, in Watercolor style, A contemplative figure ignoring a mystical cup offered from the clouds., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12466
+    },
+    {
+      "image_id": 123,
+      "file": "tarot_img_00123.png",
+      "timestamp": "2026-07-29T22:17:47.100668",
+      "style": "Watercolor",
+      "card": "The Five of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Five of Cups, in Watercolor style, A sorrowful figure mourning spilled cups while hope remains behind., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12467
+    },
+    {
+      "image_id": 124,
+      "file": "tarot_img_00124.png",
+      "timestamp": "2026-07-29T22:18:47.176954",
+      "style": "Watercolor",
+      "card": "The Six of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Six of Cups, in Watercolor style, Two children exchanging flower-filled cups, nostalgic and peaceful., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12468
+    },
+    {
+      "image_id": 125,
+      "file": "tarot_img_00125.png",
+      "timestamp": "2026-07-29T22:19:47.895040",
+      "style": "Watercolor",
+      "card": "The Seven of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Seven of Cups, in Watercolor style, Seven floating cups filled with magical visions and mysterious treasures., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12469
+    },
+    {
+      "image_id": 126,
+      "file": "tarot_img_00126.png",
+      "timestamp": "2026-07-29T22:20:48.244191",
+      "style": "Watercolor",
+      "card": "The Eight of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Eight of Cups, in Watercolor style, A solitary traveler leaving eight cups beneath a moonlit sky., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12470
+    },
+    {
+      "image_id": 127,
+      "file": "tarot_img_00127.png",
+      "timestamp": "2026-07-29T22:21:48.065171",
+      "style": "Watercolor",
+      "card": "The Nine of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Nine of Cups, in Watercolor style, A contented figure seated proudly before nine golden cups, luxurious atmosphere., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12471
+    },
+    {
+      "image_id": 128,
+      "file": "tarot_img_00128.png",
+      "timestamp": "2026-07-29T22:22:48.190062",
+      "style": "Watercolor",
+      "card": "The Ten of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ten of Cups, in Watercolor style, A joyful family beneath a rainbow of ten shining cups, idyllic scenery., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12472
+    },
+    {
+      "image_id": 129,
+      "file": "tarot_img_00129.png",
+      "timestamp": "2026-07-29T22:23:48.906633",
+      "style": "Watercolor",
+      "card": "The Page of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Page of Cups, in Watercolor style, A youthful dreamer holding a cup with a mystical fish emerging., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12473
+    },
+    {
+      "image_id": 130,
+      "file": "tarot_img_00130.png",
+      "timestamp": "2026-07-29T22:24:49.775498",
+      "style": "Watercolor",
+      "card": "The Knight of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Knight of Cups, in Watercolor style, A graceful knight riding calmly while carrying an ornate cup., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12474
+    },
+    {
+      "image_id": 131,
+      "file": "tarot_img_00131.png",
+      "timestamp": "2026-07-29T22:25:51.438680",
+      "style": "Watercolor",
+      "card": "The Queen of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Queen of Cups, in Watercolor style, A serene queen holding an elaborately carved chalice beside tranquil waters., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12475
+    },
+    {
+      "image_id": 132,
+      "file": "tarot_img_00132.png",
+      "timestamp": "2026-07-29T22:26:56.169762",
+      "style": "Watercolor",
+      "card": "The King of Cups",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The King of Cups, in Watercolor style, A wise king seated upon a throne floating above the sea with a sacred cup., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12476
+    },
+    {
+      "image_id": 133,
+      "file": "tarot_img_00133.png",
+      "timestamp": "2026-07-29T22:27:56.542726",
+      "style": "Watercolor",
+      "card": "The Ace of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Ace of Swords, in Watercolor style, A divine sword crowned with light emerging from the clouds., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12477
+    },
+    {
+      "image_id": 134,
+      "file": "tarot_img_00134.png",
+      "timestamp": "2026-07-29T22:28:58.196468",
+      "style": "Watercolor",
+      "card": "The Two of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Two of Swords, in Watercolor style, A blindfolded figure crossing two swords beneath the moon., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12478
+    },
+    {
+      "image_id": 135,
+      "file": "tarot_img_00135.png",
+      "timestamp": "2026-07-29T22:30:04.880707",
+      "style": "Watercolor",
+      "card": "The Three of Swords",
+      "prompt": "Masterpiece, Create a highly detailed Tarot card depicting The Three of Swords, in Watercolor style, A heart pierced by three swords beneath storm clouds, emotionally powerful., sharp focus, illustration, shallow depth of field, ultra detailed face",
+      "seed": 12479
+    }
+  ]
+}
